@@ -19,3 +19,9 @@ The required Assignment 02 and Suggested Exercise 09 Moodle work was submitted a
 Open each coursework folder's README and follow its setup instructions. Keep the relative directory layout. The large Suggested Exercise 08 city CSV is stored losslessly in a ZIP and restored by `python restore_large_files.py`; no rows or columns were removed. Dash projects need a local Python server and Python widget callbacks need a running notebook kernel.
 
 Third-party data, source libraries and their original terms are retained. AI assistance: OpenAI Codex assisted with code preparation, checks, documentation and publication.
+
+## Portfolio website
+
+Visit the published portfolio: [CISC7204 Data Science Portfolio](https://origami00025-lab.github.io/CISC7204-Data-Science-Portfolio/).
+
+The website source and navigation guide are in [`docs/`](docs/README.md); the site entry files are [`docs/index.html`](docs/index.html) and [`docs/index.md`](docs/index.md).
