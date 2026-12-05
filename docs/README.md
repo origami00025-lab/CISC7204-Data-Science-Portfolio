@@ -2,7 +2,7 @@
 Static portfolio for the Iris exploratory analysis and the CISC7204 Class C Team 02 semester project.
 Iris project: https://github.com/origami00025-lab/data-science-project
 Team 02 project: https://github.com/origami00025-lab/CISC7204-Class_C-Team_02-FinalProject
-GitHub Pages address: https://origami00025-lab.github.io/CISC7204-MC643920-2026GitHub/
+GitHub Pages address: https://origami00025-lab.github.io/CISC7204-Data-Science-Portfolio/
 
 ## GitHub Pages setup
 Settings > Pages > Build and deployment > Deploy from a branch > main > /docs > Save.
