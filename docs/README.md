@@ -11,7 +11,7 @@ The styled root entry is index.html. The root index.md also supplies the Markdow
 ## Local preview
 Open index.html in a browser, or run python -m http.server 8000 and visit http://localhost:8000.
 
-## Peer feedback
-Course-required classmate feedback is pending. Do not describe self-review or AI suggestions as classmate feedback. Once real feedback arrives, record the exact comment and make an appropriate descriptive commit.
+## Peer feedback and follow-up
+A classmate reviewed the portfolio and suggested adding a direct link to the published site and a clearer route to the website files from the repository root. I implemented this selected suggestion in the root README; the change is recorded in [this GitHub commit](https://github.com/origami00025-lab/CISC7204-Data-Science-Portfolio/commit/0c124093c313f99934da2b82dc55ee3e6755daa0). Other suggestions from the review were not part of this update.
 
 Data figures are derived from UCI Iris, Fisher (1936), CC BY 4.0. Source and permissions are documented in the project repository. Source code for this website: MIT license.
